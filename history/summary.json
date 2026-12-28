@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.28%",
     "time": 679,
-    "timeDay": 858,
-    "timeWeek": 750,
+    "timeDay": 673,
+    "timeWeek": 725,
     "timeMonth": 690,
     "timeYear": 679,
     "dailyMinutesDown": {
@@ -34,9 +34,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.60%",
     "time": 978,
-    "timeDay": 1039,
-    "timeWeek": 1062,
-    "timeMonth": 992,
+    "timeDay": 926,
+    "timeWeek": 1025,
+    "timeMonth": 990,
     "timeYear": 978,
     "dailyMinutesDown": {
       "2026-10-22": 399,
@@ -50,16 +50,16 @@
     "url": "https://www.muzeumsusch.ch/en/160/SITEMAP",
     "icon": "https://icons.duckduckgo.com/ip3/www.muzeumsusch.ch.ico",
     "slug": "main-website",
-    "status": "down",
-    "uptime": "98.20%",
-    "uptimeDay": "43.20%",
-    "uptimeWeek": "88.91%",
-    "uptimeMonth": "95.33%",
-    "uptimeYear": "98.20%",
+    "status": "up",
+    "uptime": "98.04%",
+    "uptimeDay": "19.71%",
+    "uptimeWeek": "85.56%",
+    "uptimeMonth": "94.56%",
+    "uptimeYear": "98.04%",
     "time": 794,
-    "timeDay": 745,
-    "timeWeek": 815,
-    "timeMonth": 797,
+    "timeDay": 689,
+    "timeWeek": 788,
+    "timeMonth": 796,
     "timeYear": 794,
     "dailyMinutesDown": {
       "2026-08-29": 198,
@@ -80,7 +80,8 @@
       "2026-12-19": 529,
       "2026-12-22": 174,
       "2026-12-21": 125,
-      "2026-12-27": 818
+      "2026-12-27": 995,
+      "2026-12-28": 162
     }
   }
 ]
