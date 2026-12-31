@@ -50,17 +50,17 @@
     "url": "https://www.muzeumsusch.ch/en/160/SITEMAP",
     "icon": "https://icons.duckduckgo.com/ip3/www.muzeumsusch.ch.ico",
     "slug": "main-website",
-    "status": "down",
-    "uptime": "97.84%",
-    "uptimeDay": "72.56%",
-    "uptimeWeek": "83.64%",
-    "uptimeMonth": "93.44%",
-    "uptimeYear": "97.84%",
-    "time": 794,
-    "timeDay": 791,
-    "timeWeek": 730,
-    "timeMonth": 791,
-    "timeYear": 794,
+    "status": "up",
+    "uptime": "97.65%",
+    "uptimeDay": "67.53%",
+    "uptimeWeek": "79.65%",
+    "uptimeMonth": "92.52%",
+    "uptimeYear": "97.65%",
+    "time": 793,
+    "timeDay": 694,
+    "timeWeek": 726,
+    "timeMonth": 788,
+    "timeYear": 793,
     "dailyMinutesDown": {
       "2026-08-29": 198,
       "2026-08-28": 144,
@@ -83,7 +83,7 @@
       "2026-12-27": 995,
       "2026-12-28": 162,
       "2026-12-30": 428,
-      "2026-12-31": 65
+      "2026-12-31": 468
     }
   }
 ]
